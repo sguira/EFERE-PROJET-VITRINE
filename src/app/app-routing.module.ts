@@ -5,6 +5,8 @@ import { ContactComponent } from './component/contact/contact.component';
 import { AproposComponent } from './component/apropos/apropos.component';
 import { ConnexionComponent } from './component/connexion/connexion.component';
 import { FaqComponent } from './component/faq/faq.component';
+import { LoginComponent } from './component/admin/login/login.component';
+import { ListUserComponent } from './component/admin/list-user/list-user.component';
 
 const routes: Routes = [
   {
@@ -26,6 +28,14 @@ const routes: Routes = [
   {
     path:'faq',
     component:FaqComponent
+  },
+  {
+    path:'admin',
+    component:LoginComponent,
+  },
+  {
+    path:'users',
+    component:ListUserComponent
   }
 ];
 

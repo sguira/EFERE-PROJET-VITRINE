@@ -1,0 +1,13 @@
+.container{
+  // background-color: black;
+  padding: 18px;
+  margin: 76px auto;
+  justify-content: center;
+  .list{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    // background-color: red;
+    justify-content: center;
+  }
+}

@@ -20,7 +20,14 @@ import { LoadingInterceptorInterceptor } from './loading-interceptor.interceptor
 import { LoadingComponent } from './widget/loading/loading.component';
 import { FooterComponent } from './component/footer/footer.component';
 import { ScrollAnimationDirective } from './scroll-animation.directive';
-
+import { LoginComponent } from './component/admin/login/login.component';
+import { AdminComponent } from './component/admin/admin.component';
+import {MatCardModule} from '@angular/material/card';
+import { ListUserComponent } from './component/admin/list-user/list-user.component';
+import { UserComponent } from './component/admin/user/user.component';
+import { SuscribeComponent } from './component/admin/suscribe/suscribe.component';
+import {MatDialogModule} from '@angular/material/dialog';
+// import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
 
 @NgModule({
   declarations: [
@@ -34,7 +41,12 @@ import { ScrollAnimationDirective } from './scroll-animation.directive';
     FaqComponent,
     LoadingComponent,
     FooterComponent,
-    ScrollAnimationDirective
+    ScrollAnimationDirective,
+    LoginComponent,
+    AdminComponent,
+    ListUserComponent,
+    UserComponent,
+    SuscribeComponent
   ],
   imports: [
     BrowserModule,
@@ -45,7 +57,10 @@ import { ScrollAnimationDirective } from './scroll-animation.directive';
     MatListModule,
     FormsModule,
     ReactiveFormsModule,
-    HttpClientModule
+    HttpClientModule,
+    MatCardModule,
+    MatDialogModule,
+    // NgbModule
   ],
   providers: [
     {

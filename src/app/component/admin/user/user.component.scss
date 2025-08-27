@@ -1,0 +1,25 @@
+.user{
+  margin: 6px;
+  padding: 11px;
+  background-color: rgb(255, 255, 255);
+  width: 270px;
+
+  .btns{
+    margin-top: 18px;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    button{
+      padding: 8px;
+      border: none;
+      background-color: blue;
+      color: white;
+      margin: 8px;
+      cursor: pointer;
+      border-radius: 4px;
+      &:hover{
+        transform: scale(1.02);
+      }
+    }
+  }
+}
